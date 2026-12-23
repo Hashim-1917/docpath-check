@@ -28,9 +28,9 @@ This is a lightweight scanner. It skips common fenced and inline code examples, 
 ## Continuous integration
 
 Copy check.mjs and the [workflow](.github/workflows/check.yml) into your project. Remove the test step if you omit check.test.mjs.
-
+.
 ## Contributing
 
 Include a minimal failing Markdown sample and the expected result in [the tests](check.test.mjs). Run both the tests and the checker before submitting. Useful next improvements include recognizing HTML comments and batching blob reads for large repositories. Keep the checker offline and read-only.
 
-Created with AI assistance. [MIT license](LICENSE).
+[MIT license](LICENSE).
